@@ -1,0 +1,18 @@
+# Fichiers de secrets
+.env
+
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+
+# Dossiers de sortie et de cache
+asset/output/
+.venv
+venv/
+
+# Fichiers de sauvegarde Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système (macOS, Windows)
+.DS_Store
+Thumbs.db
