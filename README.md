@@ -30,8 +30,8 @@ L'ensemble du code est structuré et exécuté au sein d'un **Jupyter Notebook**
 
 1.  **Cloner le dépôt**
     ```bash
-    git clone [https://github.com/VOTRE_NOM/fashiontrendintel.git](https://github.com/VOTRE_NOM/fashiontrendintel.git)
-    cd fashiontrendintel
+    git clone [https://github.com/cyrilleelie/OC_fashiontrendintel.git](https://github.com/cyrilleelie/OC_fashiontrendintel.git)
+    cd OC_fashiontrendintel
     ```
 
 2.  **Gérer les dépendances**
@@ -69,10 +69,3 @@ Le processus d'analyse pour chaque image est le suivant :
 3.  Un masque de prédiction global en niveaux de gris est reconstruit en fusionnant tous les masques retournés, où chaque niveau de gris correspond à une classe de vêtement.
 4.  Ce masque prédit est comparé au masque de vérité terrain à l'aide de la fonction `dice_score`.
 5.  Les résultats (ID de l'image, scores, etc.) sont agrégés dans des DataFrames Pandas pour l'analyse finale.
-
-## 📈 Pistes d'Amélioration
-
-* **Passage à l'échelle** : Adapter le script pour traiter l'intégralité du jeu de données, et non seulement un échantillon (`range(5)`).
-* **Benchmark de modèles** : Intégrer et évaluer d'autres modèles de segmentation pour comparer leurs performances sur ce cas d'usage.
-* **Analyse d'erreurs approfondie** : Analyser plus en détail les images où le score est faible pour comprendre les cas d'échec récurrents du modèle.
-* **Interface utilisateur** : Développer une application simple (avec Gradio ou Streamlit) pour permettre de téléverser une image et de visualiser la segmentation en direct.
